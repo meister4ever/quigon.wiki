@@ -12,4 +12,8 @@ Para correr los ejecutables (por separado, in distintas consolas):
 
 ```java -jar Client.jar```
 
-Una vez levantado el servidor, se puede utilizar comando `/load game <game>` para inicializar el juego y abrir un puerto que se quedara en espera de cliente. Todos los comandos, tanto en el cliente como en el servidor, se anteponen con `/`.
+Una vez levantado el servidor, se puede utilizar comando `/load game <game>` para inicializar el juego y abrir un puerto que se quedara en espera de cliente. Todos los comandos, tanto en el cliente como en el servidor, se anteponen con `/`. En todo momento se puede cerrar al serrvidor, ejecutando `/exit`.
+
+Del lado del cliente, se puede utilizar comando `/connect <ip:port>` para connectarse a un puerto, inicializando el proceso del juego en si. Un puerto solo soporta unico cliente, pero una vez liberado (lo cual se hacer invocando `/exit game` del lado del cliente para salir del juego, o `/exit` para cerrar cliente de una) otro cliente puede utilizarlo.
+
+
