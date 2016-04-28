@@ -1,5 +1,6 @@
 # TP gupal
 
+### Git Workflow
+Se usó GitFlow.
 
-
-Utilizar el menu a la derecha.
+_Utilizar el menu a la derecha._
