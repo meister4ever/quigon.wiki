@@ -9,6 +9,7 @@ Todo el proyecto esta dividido en 2 modulos, que se puede compilar por separado 
 Para correr los ejecutables (por separado, in distintas consolas):
 
 ```java -jar Server.jar```
+
 ```java -jar Client.jar```
 
 
