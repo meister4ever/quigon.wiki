@@ -1,6 +1,6 @@
 # TP gupal
 
-### Git Workflow
+## Git Workflow
 Se usó GitFlow.
 
 -
