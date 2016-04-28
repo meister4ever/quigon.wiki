@@ -2,7 +2,7 @@
 Se usó GitFlow.
 
 ### Estructura global del proyecto
-Todo el proyecto esta dividido en 2 modulos, que se puede compilar por separado y son totalmente independientes. Como resultado se generan 2 archivos ejecutables: _Server.jar_ y _Client.jar_.
+Todo el proyecto esta dividido en 2 modulos, que se pueden construir por separado y son totalmente independientes. Como resultado se generan 2 archivos ejecutables: _Server.jar_ y _Client.jar_.
 
 Para correr los ejecutables (por separado, in distintas consolas):
 
