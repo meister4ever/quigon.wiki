@@ -13,4 +13,4 @@ No termina su ejecución po si mismo. Queda interrumpido por server cuando ese t
 ### Client
 Un proceso simple que encapsula un socket, dando una interfaz para connectarse a un puerto, enviarle mensajes y desconnectarse.
 
-![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANNGtKTXNCLW9vaHc)
+![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANOWV5enF2RG1DbWs)
