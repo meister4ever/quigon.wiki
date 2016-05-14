@@ -1,5 +1,4 @@
 ### Server
-
 Un proceso cuya tarea es levantar PortThreads. Cada vez que se le pide levantar un juego, este crea un thread nuevo que mantendrá referencia a aquiel y se estará comunicando con el cliente. Server quedará en espera del proximo comando. Al terminar el uso del servidor, éste interrumpe todos los threads creados.
 
 ![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANNGQ2bmpHeUpiakk)
@@ -12,4 +11,6 @@ No termina su ejecución po si mismo. Queda interrumpido por server cuando ese t
 ![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANYW8wLTZ2ejZlSUE)
 
 ### Client
+Un proceso simple que encapsula un socket, dando una interfaz para connectarse a un puerto, enviarle mensajes y desconnectarse.
 
+![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANNGtKTXNCLW9vaHc)
