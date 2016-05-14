@@ -2,4 +2,4 @@
 
 - [[Home]]
 - [[Descripción general y uso]]
-- [[Analisis de Temple Quest]]
+- [[Analisis del Temple Quest]]
