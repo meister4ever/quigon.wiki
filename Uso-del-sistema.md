@@ -1,4 +1,4 @@
-## Server
+###  Server
 Para correr sevidor:
 
 ```java -jar Server.jar```
@@ -7,7 +7,7 @@ Una vez levantado el servidor, se puede utilizar comando `/load game <game>` par
 
 Se puede levantar varios juegos (o, incluso, un mismo juego varas veces) en distintos puertos y se soportan multiples clientes simultaneamente. Un puerto solo soporta unico cliente, pero una vez liberado, otro cliente puede utilizarlo. Cuando el cliente gana un juego, este ultimo se resetea en el estado inicial, arrancando el juego de nuevo. El cliente queda conectado. Una vez que el cliente se desconecta, el juego se resetea y el puerto queda abierto para otro cliente.
 
-## Client
+### Client
 Para correr el cliente:
 
 ```java -jar Client.jar```
