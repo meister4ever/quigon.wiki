@@ -4,7 +4,7 @@ Trabajo Practico de TDD.
 
 2016, 2do cuatrimestre.
 
-Se usó _GitFlow_.
+Se usó _**GitFlow**_.
 
 -
 
