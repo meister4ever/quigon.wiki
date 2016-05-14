@@ -10,4 +10,4 @@ Por otro lado, para las reglas en sí (_RuleExpression_) hicimos especializacion
 * Verificar que un elemento este vacío (_isEmptyRule_), o no.
 * Verificar el tamaño de un elemento contra otro.
 
-* Agregar imagen *
+![](https://docs.google.com/drawings/d/1cFxWCwq3DBFwZq7EmepSURnA5sZ21jNHzjpazJm_mPQ/edit?usp=sharing)
