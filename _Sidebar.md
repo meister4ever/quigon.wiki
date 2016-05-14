@@ -5,7 +5,7 @@
 - [[Logical view]]
 - [[Development view]]
 - [[Process view]]
-- [[Scenarios]]
+- [[Physical view]]
 
 - [[Descripción general y uso]]
 - [[Analisis del Temple Quest]]
