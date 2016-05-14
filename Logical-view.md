@@ -1,9 +1,9 @@
 ## Logical view
 
 Los juegos son modelados en base a elementos que los mismos contienen, tales como cofres, llaves, un jugador, etc. Movimientos que pueden ejecutar con dichos elementos, acciones que son desencadenadas por el movimiento, y reglas que definen si una acción o movimiento son válidos.
+
 Por ejemplo, se tiene el movimiento *pick* que ejecuta un elemento *key*:
-`pick key`
-Este movimiento desencadena dos acciones, una es que la llave pasa a estar en posesión del jugador, y, la otra, la llave deja de estar disponible. Para ejecutar esto, se deben cumplir las reglas que, el jugador tenia espacio para agregar la llave (por ejemplo), y que la llave estaba disponible para ser tomada.
+`pick key` . Este movimiento desencadena dos acciones, una es que la llave pasa a estar en posesión del jugador, y, la otra, la llave deja de estar disponible. Para ejecutar esto, se deben cumplir las reglas que, el jugador tenia espacio para agregar la llave (por ejemplo), y que la llave estaba disponible para ser tomada.
 
 
 ### Estructura de reglas
@@ -24,6 +24,7 @@ Por otro lado, para las reglas en sí (_RuleExpression_) hicimos especializacion
 ### Estructura de acciones
 
 Dado que son los elementos los que ejecutan los movimientos, de manera natural se utilizó el patrón "**Command**" para esta lógica.
+
 Los elementos poseen una lista de movimientos válidos, sobre los cuales, al llegar la directiva de ejecutar X movimiento sobre el elemento Y, el elemento recorre su lista, en caso de ser X un movimiento válido, simplemente se ejecuta, e valida las reglas necesarias para ejecutarse. En caso de cumplirse, se ejecutan las acciones que desencadena el movimiento, modificando los elementos que están en juego.
 
 ![](http://drive.google.com/uc?export=view&id=0B2OVri_hc5e3VXpPdFpXTWVURkU)
