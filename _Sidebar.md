@@ -1,7 +1,7 @@
 ## Menu
 
 - [[Home]]
-- [[Descripción general y uso]]
+- [[Uso del sistema]]
 
 - [[Logical view]]
 - [[Development view]]
