@@ -16,8 +16,10 @@ Por otro lado, para las reglas en sí (_RuleExpression_) hicimos especializacion
 * Verificar que un elemento este vacío (_isEmptyRule_), o no.
 * Verificar el tamaño de un elemento contra otro.
 
+![](0B2OVri_hc5e3VXpPdFpXTWVURkU)
 
 ### Estructura de acciones
 
 Dado que son los elementos los que ejecutan los movimientos, de manera natural se utilizó el patrón "**Command**" para esta lógica.
 Los elementos poseen una lista de movimientos válidos, sobre los cuales, al llegar la directiva de ejecutar X movimiento sobre el elemento Y, el elemento recorre su lista, en caso de ser X un movimiento válido, simplemente se ejecuta, e valida las reglas necesarias para ejecutarse. En caso de cumplirse, se ejecutan las acciones que desencadena el movimiento, modificando los elementos que están en juego.
+
