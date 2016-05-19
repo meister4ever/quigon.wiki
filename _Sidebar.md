@@ -9,5 +9,5 @@
 - [[Physical view]]
 
 ### Extras
-- [[Análisis de Ventajas y Desventajas]]
+- [[Análisis de ventajas y desventajas]]
 - [[Analisis del Temple Quest]]
