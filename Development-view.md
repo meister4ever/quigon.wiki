@@ -3,4 +3,4 @@ Actualmente Engine, Server, Client y cada uno de los juegos quedan en un proyect
 ![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANU2JFVXA1TEctZVE)
 
 De esa forma uno podria crear proyecto separado para implementar un juego, y solo seria necesario que tenga el Engine.jar. 
-Esto no era asi durante la primera iteración, donde el motor, servidor y todos los juegos eran parte de un solo modulo y siempre vinian juntos.
+Esto no era asi durante la primera iteración, donde el motor, servidor y todos los juegos eran parte de un solo modulo y siempre vinian juntos. Los cambios hechos permitieron evitar el acoplamiento donde justamente no deberia estar.
