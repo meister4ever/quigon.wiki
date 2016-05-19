@@ -1,4 +1,4 @@
-Todo lo que se describe a continuación se quedó desde la primera iteración, y no sufrió modificaciones.
+Lo que se describe a continuación se quedó desde la primera iteración, y no sufrió modificaciones.
 
 ### Server
 Un proceso cuya tarea es levantar PortThreads. Cada vez que se le pide levantar un juego, este crea un thread nuevo que mantendrá referencia a aquiel y se estará comunicando con el cliente. Server quedará en espera del proximo comando. Al terminar el uso del servidor, éste interrumpe todos los threads creados.
