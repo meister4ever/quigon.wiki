@@ -1,4 +1,4 @@
-## Logical view
+## Logical view it1
 
 Los juegos son modelados en base a elementos que los mismos contienen, tales como cofres, llaves, un jugador, etc. Movimientos que pueden ejecutar con dichos elementos, acciones que son desencadenadas por el movimiento, y reglas que definen si una acción o movimiento son válidos.
 
