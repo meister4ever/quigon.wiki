@@ -5,7 +5,7 @@
 ### Documentación de diseño
 - [[Logical view it1]]
 - [[Development view it1]]
-- [[Process view it1]]
+- [[Process view]]
 - [[Physical view]]
 
 ### Extras
