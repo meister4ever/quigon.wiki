@@ -8,6 +8,4 @@
 - [Development view it1](Development-view-it1)
 - [Process view it1](Process-view-it1)
 - [Physical view](Physical-view)
-- [Scenarios](Scenarios)
-
 - [Analisis del Temple Quest](Analisis-del-Temple-Quest)
