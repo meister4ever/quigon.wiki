@@ -20,3 +20,5 @@ Para salir del juego y liberar el puerto se debe invocar `/exit game`. Tambien s
 
 ### Construcción de juegos nuevos
 Para eso alcanza simplemente crear un proyecto nuevo, agregarle Engine.jar como una libreria y, utilizando clases provistas por la ultima, extender clase abstracta GameBuilderImp (esta a su vez implementa interfaz GameBuilder). Una vez compilado el juego en un JAR, puede ser pasado como parametro en `/load game <path_to_jar>` en el servidor.
+
+Esta ultima funcionalidad no era provista durante iteración 1.
