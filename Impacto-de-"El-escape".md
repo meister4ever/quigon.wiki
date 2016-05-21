@@ -1,0 +1,1 @@
+Impacto de "El escape"
