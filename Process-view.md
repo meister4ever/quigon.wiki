@@ -20,3 +20,5 @@ No termina su ejecución por si mismo. Queda interrumpido por PortThread cuando 
 Un proceso que encapsula un Socket, dando una interfaz para connectarse a un puerto, enviarle mensajes, recibir respuestas y desconnectarse.
 
 ![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANZThqMlBibTctMHM)
+
+### Diagramas de secuencia
