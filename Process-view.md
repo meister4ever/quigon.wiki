@@ -26,3 +26,6 @@ Un proceso que encapsula un Socket, dando una interfaz para connectarse a un pue
 Un comando no soportado por el juego es aquel que ningun item/objeto del juego puede procesarlo.
 
 ![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANblREaW4xUVZnQjg)
+
+#### Comando invalido
+![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANcmxvQnNQaGI3SEk)
