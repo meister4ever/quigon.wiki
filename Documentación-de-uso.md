@@ -14,7 +14,7 @@ Para correr el cliente:
 
 Del lado del cliente se puede utilizar comando `/connect <ip:port>` para connectarse a un puerto, inicializando el proceso del juego en si. Esto se puede hacer siempre, incluso si el cliente ya esta connectado a un puerto: se desconectara de aquel automaticamente.
 
-Una vez conectado al servidor, el cliente puede consultar ayuda del juego que esta jugando con el comando `/help`, o enviar comandos relacionados con el gameplay del juego en si.
+Una vez conectado al servidor, el cliente puede consultar ayuda del juego que esta jugando con el comando `/help`, o enviar comandos relacionados con el gameplay del juego en si (estos no requieren anteponer `/`).
 
 Para salir del juego debe invocar `/exit game`. Tambien se puede usar `/exit` para cerrar cliente de una.
 
