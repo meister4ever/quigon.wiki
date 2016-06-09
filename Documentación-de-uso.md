@@ -16,7 +16,7 @@ Del lado del cliente se puede utilizar comando `/connect <ip:port>` para connect
 
 Una vez conectado al servidor, el cliente puede consultar ayuda del juego que esta jugando con el comando `/help`, o enviar comandos relacionados con el gameplay del juego en si.
 
-Para salir del juego y liberar el puerto se debe invocar `/exit game`. Tambien se puede usar `/exit` para cerrar cliente de una.
+Para salir del juego debe invocar `/exit game`. Tambien se puede usar `/exit` para cerrar cliente de una.
 
 ### Construcción de juegos nuevos
 Para eso alcanza simplemente crear un proyecto nuevo, agregarle Engine.jar como una libreria y, utilizando clases provistas por la ultima, extender clase abstracta GameBuilderImp (esta a su vez implementa interfaz GameBuilder). Una vez compilado el juego en un JAR, puede ser pasado como parametro en `/load game <path_to_jar>` en el servidor.
