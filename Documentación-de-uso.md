@@ -3,7 +3,7 @@ Para correr sevidor:
 
 ```java -jar Server.jar```
 
-Una vez levantado el servidor, se puede utilizar comando `/load game <path_to_jar>` para inicializar el juego (previamente compilado) ubicado en la ruta indicada y abrir un puerto que se quedara en espera de cliente/s. Todos los comandos, tanto en el cliente como en el servidor, se anteponen con `/`. En todo momento se puede cerrar al servidor, ejecutando `/exit`.
+Una vez levantado el servidor, se puede utilizar comando `/load game <path_to_jar>` para inicializar el juego (previamente compilado) ubicado en la ruta indicada y abrir un puerto que se quedara en espera de cliente/s. Todos los comandos especiales, tanto en el cliente como en el servidor, se anteponen con `/`. En todo momento se puede cerrar al servidor, ejecutando `/exit`.
 
 Se puede levantar varios juegos (o, incluso, un mismo juego varas veces) en distintos puertos y se soportan multiples clientes simultaneamente. Un puerto soportara tantos clientes cuantos jugadores permite el juego. Cuando alguien gana un juego, este ultimo se resetea en el estado inicial, arrancando el juego de nuevo. Los clientes quedan conectados. Una vez que ultimo cliente se desconecta, el juego se resetea tambien.
 
