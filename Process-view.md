@@ -11,7 +11,7 @@ No termina su ejecución por si mismo. Queda interrumpido por Server cuando se c
 ![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANYW8wLTZ2ejZlSUE)
 
 ### ClientThread
-Un thread lanzado por PortThread por cada cliente conectado. Gestiona intercambio de menssajes con el cliente particular, esperando mensajes de el y enviandole las respuestas.
+Un thread lanzado por PortThread para cada cliente conectado. Encapsula un Socket y gestiona intercambio de menssajes con el cliente particular, esperando mensajes de el y enviandole las respuestas y avisos.
 
 ![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANbkpIaDR4UnhBeEU)
 
