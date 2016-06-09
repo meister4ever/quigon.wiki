@@ -1,21 +1,22 @@
-### Server
+### Threads
+#### Server
 Un proceso cuya tarea es levantar PortThreads. Cada vez que se le pide levantar un juego, este crea un thread nuevo que mantendrá referencia a aquiel y estara gestionando el port asignado para comunicacón con clientes. Server quedará en espera del proximo comando. Al terminar el uso del servidor, éste interrumpe todos los PortThread levantados.
 
 ![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANNGQ2bmpHeUpiakk)
 
-### PortThread
+#### PortThread
 Un thread particular dentro del proceso Server. Encapsula un par ServerSocket/Game, relacionandolos. Accepta los clientes (lanzando ClientThread) y los mantiene, asi que su responsabilidad es propagación de información entre ellos, tal como los eventos del juego, connecciones y desconecciones de jugadores, perdidas, ganancias, etc. Resetea el juego si hay un ganador o se desconectó último cliente.
 
 No termina su ejecución por si mismo. Queda interrumpido por Server cuando se cierra.
 
-![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANYW8wLTZ2ejZlSUE)
-
-### ClientThread
-Un thread lanzado por PortThread para cada cliente conectado. Encapsula un Socket y gestiona intercambio de menssajes con el cliente particular, esperando mensajes de el y enviandole las respuestas y avisos.
-
 ![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANbkpIaDR4UnhBeEU)
 
-### Client
+#### ClientThread
+Un thread lanzado por PortThread para cada cliente conectado. Encapsula un Socket y gestiona intercambio de menssajes con el cliente particular, esperando mensajes de el y enviandole las respuestas y avisos.
+
+No termina su ejecución por si mismo. Queda interrumpido por PortThread cuando este se interrumpe.
+
+#### Client
 Un proceso que encapsula un Socket, dando una interfaz para connectarse a un puerto, enviarle mensajes, recibir respuestas y desconnectarse.
 
 ![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANZThqMlBibTctMHM)
