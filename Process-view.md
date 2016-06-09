@@ -22,3 +22,5 @@ Un proceso que encapsula un Socket, dando una interfaz para connectarse a un pue
 ![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANZThqMlBibTctMHM)
 
 ### Diagramas de secuencia
+#### Comando no soportado por el juego
+![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANblREaW4xUVZnQjg)
