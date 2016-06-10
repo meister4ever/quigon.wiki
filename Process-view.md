@@ -7,7 +7,7 @@ Un proceso cuya tarea es levantar PortThreads. Cada vez que se le pide levantar 
 #### PortThread
 Un thread particular dentro del proceso Server. Encapsula un par ServerSocket/Game relacionados. Accepta los clientes (lanzando ClientThread) y los mantiene, asi que su responsabilidad es propagación de información entre ellos sobre cosas como los eventos del juego, connecciones y desconecciones de jugadores, perdidas, ganancias, etc. Resetea el juego si hay un ganador o se desconectó último cliente.
 
-No termina su ejecución por si mismo. Es interrumpido por Server cuando se cierra.
+No termina su ejecución por si mismo. Es interrumpido por Server cuando este se cierra.
 
 ![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANbkpIaDR4UnhBeEU)
 
