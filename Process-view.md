@@ -19,7 +19,7 @@ No termina su ejecución por si mismo. Queda interrumpido por PortThread cuando 
 #### Client
 Proceso que encapsula un Socket, dando una interfaz para connectarse a un puerto, enviarle mensajes, recibir respuestas y desconnectarse. Posee 2 threads. El principal, que gestiona comandos ingresados por usuario y envia mensajes a servidor en caso de estar conectado. Y uno que se lanza una vez conectado, que siempre queda en espera de mensajes que llegan desde el servidor (respuestas a los comandos o avisos).
 
-![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANZThqMlBibTctMHM)
+![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANZm03SGFGVVNDTDQ)
 
 ### Diagramas de secuencia
 #### Comando no soportado por el juego
