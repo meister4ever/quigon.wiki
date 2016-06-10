@@ -17,7 +17,7 @@ Un thread lanzado por PortThread para cada cliente conectado. Encapsula un Socke
 No termina su ejecución por si mismo. Queda interrumpido por PortThread cuando este se interrumpe.
 
 #### Client
-Un proceso que encapsula un Socket, dando una interfaz para connectarse a un puerto, enviarle mensajes, recibir respuestas y desconnectarse.
+Proceso que encapsula un Socket, dando una interfaz para connectarse a un puerto, enviarle mensajes, recibir respuestas y desconnectarse. Posee 2 threads, uno que gestiona comandos ingresados por usuario y envia mensajes a servidor, y otro que siempre queda en espera de mensajes que llegan desde el servidor (respuestas a los comandos o avisos).
 
 ![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANZThqMlBibTctMHM)
 
