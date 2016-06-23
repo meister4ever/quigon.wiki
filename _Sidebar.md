@@ -3,7 +3,7 @@
 - [[Documentación de uso]]
 
 ### Documentación de diseño
-- [[Logical view it1]]
+- [[Logical view]]
 - [[Development view]]
 - [[Process view]]
 - [[Physical view]]
