@@ -11,4 +11,4 @@
 ### Extras
 - [[Análisis de ventajas y desventajas]]
 - [[Analisis del Temple Quest]]
-- [[Impacto de "El escape"]]
+- [[Impacto de "El escape 2"]]
