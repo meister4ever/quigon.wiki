@@ -1,0 +1,2 @@
+Para el concepto del random y del tiempo, se tuvo que modificar le modelo dependiendo de nuevas interfaces, en nuestro caso la interfaz GameRandom y la clase abstracta GameTimer (que debía extender de Observable).
+De esa forma en la creación de cada juego
