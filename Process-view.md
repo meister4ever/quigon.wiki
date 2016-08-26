@@ -9,7 +9,7 @@ Un thread particular dentro del proceso Server. Encapsula un par ServerSocket/Ga
 
 No termina su ejecución por si mismo. Es interrumpido por Server cuando este se cierra.
 
-![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANbkpIaDR4UnhBeEU)
+![](https://s22.postimg.org/hh8or9df5/Threads.png)
 
 #### ClientThread
 Un thread lanzado por PortThread para cada cliente conectado. Encapsula un Socket y gestiona intercambio de menssajes con el cliente particular, esperando mensajes de el y enviandole las respuestas y avisos.
