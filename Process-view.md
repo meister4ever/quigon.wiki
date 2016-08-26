@@ -25,13 +25,13 @@ Proceso que encapsula un Socket, dando una interfaz para connectarse a un puerto
 #### Comando no soportado por el juego
 Un comando no soportado por el juego es aquel que ningun item/objeto del juego puede procesarlo.
 
-![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANblREaW4xUVZnQjg)
+![](https://s11.postimg.org/dzamag64j/Comando_No_Soportado.png)
 
 #### Comando invalido
-![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANcmxvQnNQaGI3SEk)
+![](https://s14.postimg.org/gioc4yott/Comando_Invalido.png)
 
 #### Comando valido
-![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANYkdqekNVcXNCa00)
+![](https://s13.postimg.org/jk05a0uhj/Comando_Valido.png)
 
 #### Look around
 ![](https://s4.postimg.org/lmz223fgt/Look_Around.png)
