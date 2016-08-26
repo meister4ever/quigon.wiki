@@ -34,7 +34,7 @@ Un comando no soportado por el juego es aquel que ningun item/objeto del juego p
 ![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANYkdqekNVcXNCa00)
 
 #### Look around
-![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANNmdkR05SNHQtT2s)
+![](https://s4.postimg.org/lmz223fgt/Look_Around.png)
 
 #### What can I do with
 ![](https://s22.postimg.org/h89x7gwgh/What_Can_IDo.png)
