@@ -2,7 +2,7 @@
 #### Server
 Un proceso cuya tarea es levantar PortThreads. Cada vez que se le pide levantar un juego, este crea un thread nuevo que mantendrá referencia a aquiel y estara gestionando el port asignado para comunicacón con clientes. Server quedará en espera del proximo comando. Al terminar el uso del servidor, éste interrumpe todos los PortThread levantados.
 
-![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANNGQ2bmpHeUpiakk)
+![](https://s21.postimg.org/l82a68aev/Actividades_Server.png)
 
 #### PortThread
 Un thread particular dentro del proceso Server. Encapsula un par ServerSocket/Game relacionados. Accepta los clientes (lanzando ClientThread) y los mantiene, asi que su responsabilidad es propagación de información entre ellos sobre cosas como los eventos del juego, connecciones y desconecciones de jugadores, perdidas, ganancias, etc. Resetea el juego si hay un ganador o se desconectó último cliente.
