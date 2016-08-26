@@ -37,4 +37,4 @@ Un comando no soportado por el juego es aquel que ningun item/objeto del juego p
 ![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANNmdkR05SNHQtT2s)
 
 #### What can I do with
-![](http://drive.google.com/uc?export=view&id=0B34IyVcRmLANNng4WnFMSWt4SzA)
+![](https://s22.postimg.org/h89x7gwgh/What_Can_IDo.png)
